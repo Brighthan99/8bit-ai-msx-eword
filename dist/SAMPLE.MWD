@@ -1,0 +1,29 @@
+#!MWD1
+title: E-Word Sample
+font: body16
+printfont: disp32
+
+<-> # E-Word
+
+Every mark the format has, one page at a time. 이 문서 한 장에 서식 표기가 전부 들어 있다. この一枚に書式の印がすべて入っています。
+Where a line breaks is the renderer's decision, not the file's. **Bold** and __underline__ carry across a break: **굵은 글씨도 이어지고**, __日本語の下線も__.
+
+# Marks
+> A quote is indented and keeps a rule down its left edge. 인용은 왼쪽에 세로 줄이 선다. 引用は左に線が立ちます。
+~ A caption is grey. 캡션은 회색이다. 説明は灰色です。
+-> Right aligned. 오른쪽 정렬. 右寄せ。
+<-> Centred. 가운데 정렬. 中央。
+A \# or a \* at the head of a line is a character when a backslash escapes it.
+
+# Anchored
+![At the anchor](BVOLLEY.SC5 crop=0,46,256,106 align=left)
+A picture with no float sits where its own line sits. 앵커가 놓인 자리에 그대로 앉고, 글은 그 줄부터 옆으로 흐른다. この絵は左に置かれます。
+
+# float=top
+![Top band](AIMSX.SC5 crop=0,52,256,84 align=right float=top)
+float=top lifts the picture to the top of the page it lands on, and the text before the anchor flows beside it too. 위쪽 띠로 올라가며, 앵커보다 앞의 글도 그 옆으로 흐른다.
+
+# float=bottom
+![Bottom band](GAME.SC5 crop=0,52,256,84 align=right float=bottom)
+float=bottom does the same at the foot of the page. Alignment is left or right, and one page takes one band. 아래쪽 띠는 같은 일을 지면 아래에서 한다. 下の帯も同じです。
+

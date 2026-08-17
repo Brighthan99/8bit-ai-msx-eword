@@ -1,0 +1,3 @@
+# The uncompressed image is a build product; only the gzip goes in
+web/eword.img
+.DS_Store
